@@ -1,4 +1,4 @@
-FROM docker.io/eclipse-temurin:27-jdk@sha256:f67511a7888677dbc4fb64ee6f17f9237c24d2b110f65a61716a3b516b6b3fa8
+FROM docker.io/eclipse-temurin:27-jdk@sha256:7114b6e45c77a4eb8928a01b14ac83192ab568c7f696973a57ef7b9950251451
 
 RUN echo 'debconf debconf/frontend select Noninteractive' | debconf-set-selections \
     && dpkg --add-architecture i386 \
